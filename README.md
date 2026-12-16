@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**devadharshini3007/devadharshini3007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 💫 About Me:
+ Hi, I'm Devadharshini S 👋<br><br>Full Stack Developer | Python | React.js | PHP<br>📍 Trichy, Tamil Nadu, India<br><br> 👩‍💻 About Me<br>I'm a Master of Science graduate and a full stack developer with internship experience building web applications with React.js, PHP, and MySQL. I enjoy solving problems, learning new technologies, and turning ideas into working products. I also have hands-on experience applying deep learning (CNN) to real-world problems using Python.<br><br> 🛠️ Tech Stack<br><br>Frontend<br>![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)<br>![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)<br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)<br><br>Backend<br>![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)<br><br>Frameworks<br>![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)<br>![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)<br><br>Database<br>![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)<br>![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)<br><br>Tools<br>![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)<br>![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)<br>![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)<br><br>🚀 Featured Projects<br>- Task Management System – A web app to manage employees, projects, attendance, and roles. Built with React.js, PHP, and MySQL, with REST API integration tested using Postman.<br>- Medicinal Plant Prediction System – A CNN-based deep learning model in Python that classifies medicinal plants from leaf images with ~90% accuracy, designed to be lightweight enough for mobile deployment.<br><br>💼 Experience<br>Full Stack Developer Intern @ Suyap Tech Solutions (June 2024 – Aug 2024)<br><br>🎓 Education<br>- M.Sc. – Bishop Heber College, Tiruchirappalli (2023 – 2025)<br>- B.Sc. – Nehru Memorial College, Puthanampatti (2020 – 2023)<br><br> 🌱 Currently<br>Looking for opportunities as a Full Stack / Python Developer and continuing to learn and build.<br><br> 📫 Connect with Me<br>[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devadharshini-s-01011421a)<br>[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devadharshini3007@gmail.com)
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/devadharshini-s-01011421a) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Dharshini Sivakumar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:devadharshini3007@gmail.com) 
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=devadharshini3007&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=devadharshini3007&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=devadharshini3007&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=devadharshini3007&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
